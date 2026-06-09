@@ -1,0 +1,6 @@
+{
+  "name": "Личные Финансы",
+  "description": "Приватный минималистичный трекер финансов с интеграцией карт, бюджетом, аналитикой и экспортом отчетов в PDF и CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
